@@ -1,0 +1,11 @@
+*{
+  margin : 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+.app{
+ 
+  background: url("https://i.pinimg.com/1200x/dd/34/f2/dd34f2caf11d4e4f235559eba14bf832.jpg") no-repeat center center/cover;
+  
+}
