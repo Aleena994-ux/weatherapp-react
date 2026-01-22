@@ -32,7 +32,7 @@ const Weather = () => {
                     cityName: data.name
                 });
             } else {
-                setError(data.message || "Location not found");
+              setError("Location not found");
                 setWeatherData(null);
             }
         } catch (error) {
