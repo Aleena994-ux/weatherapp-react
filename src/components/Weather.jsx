@@ -55,11 +55,11 @@ const Weather = () => {
                         <input 
                             type="text"
                             className="form-control form-control-lg"
-                            placeholder='Enter City'
+                            placeholder='Enter Location'
                             value={city}
                             onChange={(e) => setCity(e.target.value)}
                             onKeyPress={handleKeyPress}
-                            aria-label="City search input"
+                            aria-label="search input"
                         />
                         <button 
                             className='btn btn-primary search-btn' 
@@ -82,8 +82,8 @@ const Weather = () => {
                 <div className="weather-card card text-center shadow">
                     <div className="card-body">
                         <h4 className="card-title">
-                            Weather in {weatherData ? weatherData.cityName : "City"}
-                        </h4>
+                       {weatherData ? `Weather in ${weatherData.cityName}` : "Search a location to view weather"}
+                       </h4>
 
                         {loading ? (
                             <div className="loading-spinner">
